@@ -8,3 +8,6 @@ git branch branchname
 git branch -v
 gi checkout branchname
 git merge branchname
+
+git branch -d branchname
+git push origin -d branchname
