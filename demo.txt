@@ -3,7 +3,7 @@ git status
 git add filenm
 git remote add
 git config
-git commit
+git commit -m "commit"
 git branch branchname
 git branch -v
 gi checkout branchname
