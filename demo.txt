@@ -6,3 +6,4 @@ git config
 git commit
 git branch branchname
 git branch -v
+gi checkout branchname
